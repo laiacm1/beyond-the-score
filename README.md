@@ -1,4 +1,5 @@
-# Beyond the Score — review site v0.2
-Upload all files at the root of the existing GitHub Pages repository, replacing same-name files. Keep deployment from main / (root). All navigation is relative; no build step is required.
+# Beyond the Score — review site v0.3
 
-The interactive examples use fictional data. Published study figures are labeled and sourced separately. Independent educational review is required before community delivery. No organization has endorsed or adopted these materials. No personal data are requested.
+Institutional navy-and-white design based on the CAEFO visual reference. Five pages, learning lab, and the existing workshop. Upload all eight files at repository root, replacing same-name files. Keep GitHub Pages deployment from main / (root).
+
+All educational examples remain fictional; published evidence is separate. Independent scientific and educational review remains necessary before community distribution. No organizational endorsement or adoption claimed. No personal data requested. The workshop presentation is unchanged from v0.2.
